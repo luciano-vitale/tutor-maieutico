@@ -1,7 +1,7 @@
 # Manuale operativo per lo studente — StudIA Tutor Maieutico
 
 **Guida pratica all'utilizzo socratico in laboratorio e a casa secondo l'AUP-IA e il regime zero-data.**  
-*I.I.S.S. "Marconi-Hack" — Bari (indirizzi ITT Informatica e Liceo Scientifico opzione Scienze Applicate)*
+*Scuola secondaria di secondo grado (indirizzi ITT Informatica e Telecomunicazioni e Liceo Scientifico opzione Scienze Applicate)*
 
 ---
 
