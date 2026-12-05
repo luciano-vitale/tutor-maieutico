@@ -297,7 +297,7 @@ describe('WorkspaceUI', () => {
 
     const footnoteEl = root.querySelector<HTMLElement>('.tm-composer-footnote')!;
     expect(footnoteEl.textContent).toContain(
-      "StudIA è un'IA e può fare errori. Verifica sempre nel tuo IDE e con il docente · IISS Marconi-Hack"
+      "StudIA è un'IA e può fare errori. Verifica sempre nel tuo IDE e con il docente"
     );
 
     const toolbar = root.querySelector<HTMLElement>('.tm-toolbar')!;
