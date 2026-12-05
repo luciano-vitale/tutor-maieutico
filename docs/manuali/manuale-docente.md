@@ -1,7 +1,7 @@
 # Manuale per il docente e l'assistente tecnico — StudIA Tutor Maieutico
 
 **Guida all'installazione di laboratorio (Standalone Loopback & LAN), alla configurazione didattica e alla conduzione delle esercitazioni secondo AUP-IA, PUIA e art. 25 L. 132/2025.**  
-*I.I.S.S. "Marconi-Hack" — Bari (indirizzi ITT Informatica e Liceo Scientifico opzione Scienze Applicate)*
+*Scuola secondaria di secondo grado (indirizzi ITT Informatica e Telecomunicazioni e Liceo Scientifico opzione Scienze Applicate)*
 
 ---
 
