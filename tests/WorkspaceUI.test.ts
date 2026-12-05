@@ -1017,7 +1017,7 @@ describe('WorkspaceUI', () => {
     // 1. Inserisce dati contenenti PII e CU-12
     codeInput.value = '/* Autore: Mario Rossi, Classe: 3A */\nconst key = "sk-1234567890abcdef12345678";';
     codeInput.dispatchEvent(new Event('input', { bubbles: true }));
-    errorInput.value = 'errore inviato a mario.rossi@marconihack.edu.it';
+    errorInput.value = 'errore inviato a mario.rossi@scuola-esempio.edu.it';
     errorInput.dispatchEvent(new Event('input', { bubbles: true }));
     preCommitmentInput.value = 'Ho la dislessia e non capisco come mai la struct dia errore.';
     preCommitmentInput.dispatchEvent(new Event('input', { bubbles: true }));
@@ -1133,7 +1133,7 @@ describe('WorkspaceUI', () => {
     expect(preCommitmentInput.value).toBe('');
 
     followupInput.value =
-      'Sono Luciano Vitale della classe 3IC, la mia mail è luciano.vitale@marconihack.edu.it e non capisco perché il ciclo non termina.';
+      'Sono Mario Rossi della classe 3A, la mia mail è mario.rossi@scuola-esempio.edu.it e non capisco perché il ciclo non termina.';
     followupInput.dispatchEvent(new Event('input', { bubbles: true }));
     followupForm.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
     await Promise.resolve();
