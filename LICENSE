@@ -1,21 +1,29 @@
-MIT License
+Flowgica Sustainable Use License, Version 1.0
 
-Copyright (c) 2026 Luciano Vitale - I.I.S.S. "Marconi-Hack" - Bari
+Copyright (c) 2026 Luciano Vitale ("Licensor")
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Acceptance
+By using, copying, modifying, creating derivative works of, or distributing the software ("Software"), you agree to all of the terms and conditions of this license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Copyright License
+Subject to the terms, limitations, and conditions of this license, the Licensor grants you a non-exclusive, royalty-free, worldwide, non-sublicensable, non-transferable copyright license to use, copy, modify, prepare derivative works of, and non-commercially distribute or make available the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Limitations and Conditions
+a. Personal, Educational, and Non-Commercial Use: You may use, modify, and share the Software free of charge for personal, academic, educational, or non-commercial purposes.
+b. Internal Business Purpose: You may use and modify the Software within your organization solely for your own internal business operations, provided you do not sell, rent, lease, lend, sublicense, or provide the Software (or any part or derivative work of it) as a commercial product or service to third parties.
+c. No Managed Services or Commercial Redistribution: You may not sell, license for a fee, commercially distribute, host, deploy, bundle, or offer the Software—whether modified or unmodified—as a paid or commercial service, managed service, hosted service, platform-as-a-service (PaaS), or software-as-a-service (SaaS) to any third party.
+d. Redistribution, Attribution, and Notices: Any permitted distribution of the Software or of any derivative work must remain subject to the terms of this license, include a complete copy of this license, and retain unaltered all copyright, trademark, licensing, and attribution notices included by the Licensor.
+e. Trademarks: This license does not grant you any right to use the "Flowgica" or "StudIA" names or logos, or any other names, trademarks, service marks, or logos of the Licensor, except as strictly required for reasonable attribution under Section 3.d.
+f. Reserved Rights: Any use of the Software outside the scope of this license requires a separate written copyright license agreement with the Licensor.
+
+4. Patent License and Defensive Termination
+Subject to the limitations and conditions of this license, the Licensor grants you a non-exclusive, royalty-free, worldwide patent license under any patent claims licensable by the Licensor to make, have made, use, and import the Software solely within the scope permitted in Section 3. This patent license does not apply to patent infringement caused by modifications or additions to the Software, or by combinations with other software. If you institute patent litigation alleging that the Software infringes a patent, all licenses granted to you under this license shall terminate immediately.
+
+5. Termination
+If you breach any term or condition of this license, all rights granted to you under this license terminate automatically and immediately. However, if you cease such breach and cure it within thirty (30) days of becoming aware of it, your license is reinstated unless terminated again for a subsequent breach.
+
+6. Disclaimer of Warranty and Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW (AND EXCLUDING CASES OF WILLFUL MISCONDUCT OR GROSS NEGLIGENCE WHERE MANDATORILY REQUIRED BY LAW), IN NO EVENT SHALL THE LICENSOR OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. Governing Law and Severability
+This license shall be governed by and construed in accordance with the laws of Italy, without prejudice to mandatory consumer protection provisions where applicable. If any provision of this license is held invalid or unenforceable, it shall be reformed only to the extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.
