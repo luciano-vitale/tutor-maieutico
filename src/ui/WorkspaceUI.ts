@@ -503,7 +503,7 @@ export async function mountWorkspaceUI(
               </button>
             </form>
             <p class="tm-composer-footnote">
-              <strong>StudIA</strong> è un'IA e può fare errori. Verifica sempre nel tuo IDE e con il docente · IISS Marconi-Hack
+              <strong>StudIA</strong> è un'IA e può fare errori. Verifica sempre nel tuo IDE e con il docente
             </p>
           </div>
         </section>
