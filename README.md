@@ -1,8 +1,12 @@
-# StudIA Tutor Maieutico — I.I.S.S. "Marconi-Hack" (Bari)
+# StudIA — Tutor Maieutico
 
 **Applicazione web didattica client-side 100% offline e zero-data per l'affiancamento socratico allo studio dell'informatica e della programmazione nei laboratori scolastici.**
 
-[![Licenza: MIT](https://img.shields.io/badge/Licenza-MIT-blue.svg)](./LICENSE)
+**Domini di riferimento**: `flowgica.it` · `flowgica.ai`  
+**Autore**: Luciano Vitale  
+**Licenza**: Flowgica Sustainable Use License, Version 1.0
+
+[![Licenza: Flowgica SUL 1.0](https://img.shields.io/badge/Licenza-Flowgica_SUL_1.0-blue.svg)](./LICENSE)
 
 > **Nota sull'isolamento offline**: i badge e i link di documentazione sono puramente descrittivi nel repository Git; il bundle applicativo compilato (`dist/`) non carica alcun asset, font, icona o script da CDN o dalla rete Internet (ADR-0004).
 
@@ -10,12 +14,12 @@
 
 ## 1. Finalità pedagogica e quadro normativo
 
-**Tutor Maieutico** nasce per rispondere a un'esigenza concreta dei laboratori di informatica della scuola secondaria di secondo grado (indirizzi **ITT Informatica e Telecomunicazioni** e **Liceo Scientifico opzione Scienze Applicate**): offrire agli studenti un supporto intelligente durante le esercitazioni di codifica **senza mai sostituirsi al loro ragionamento autonomo**.
+**StudIA — Tutor Maieutico** nasce per rispondere a un'esigenza concreta dei laboratori di informatica della scuola secondaria di secondo grado (indirizzi **ITT Informatica e Telecomunicazioni** e **Liceo Scientifico opzione Scienze Applicate**): offrire agli studenti un supporto intelligente durante le esercitazioni di codifica **senza mai sostituirsi al loro ragionamento autonomo**.
 
-A differenza dei comuni assistenti di codifica o chatbot generalisti in cloud che generano codice risolutivo pronto per il copia-incolla, **Tutor Maieutico** attua tecnicamente e didatticamente:
+A differenza dei comuni assistenti di codifica o chatbot generalisti in cloud che generano codice risolutivo pronto per il copia-incolla, **StudIA** attua tecnicamente e didatticamente (in coerenza con i modelli scolastici di *Acceptable Use Policy per l'IA* — `AUP-IA` — e di *Piano d'uso dell'IA* — `PUIA` — ispirati alle Linee guida MIM D.M. 166/2025 e alla Legge 132/2025):
 
-- **Primato dell'apprendimento e invariante di non-sostituzione (AUP-IA §1, §5.2 e art. 25 Legge 23 settembre 2025, n. 132)**: l'applicazione impone allo studente di esplicitare il proprio **pre-impegno cognitivo** prima di qualsiasi richiesta e applica una doppia barriera (**System Prompt** + **guardrail anti-soluzione** deterministico lato client, [ADR-0003](./docs/adr/0003-dual-barrier-non-substitution-guardrail.md)) che impedisce la fornitura di soluzioni pronte, guidando invece lo studente attraverso i 4 stadi della **progressione maieutica** fino all'**escalation al docente** in laboratorio (*Human-in-the-Loop*).
-- **Inquadramento nel Piano d'uso dell'IA (PUIA)**:
+- **Primato dell'apprendimento e invariante di non-sostituzione (modello AUP-IA §1, §5.2 e art. 25 Legge 23 settembre 2025, n. 132)**: l'applicazione impone allo studente di esplicitare il proprio **pre-impegno cognitivo** prima di qualsiasi richiesta e applica una doppia barriera (**System Prompt** + **guardrail anti-soluzione** deterministico lato client, [ADR-0003](./docs/adr/0003-dual-barrier-non-substitution-guardrail.md)) che impedisce la fornitura di soluzioni pronte, guidando invece lo studente attraverso i 4 stadi della **progressione maieutica** fino all'**escalation al docente** in laboratorio (*Human-in-the-Loop*).
+- **Inquadramento nei modelli di Piano d'uso dell'IA (PUIA)**:
   - `CU-05`, `CU-11`, `CU-15`: **banner permanente di disclosure AUP-IA** sempre visibile che attesta l'interazione con un sistema di IA generativa soggetto a possibili imprecisioni.
   - `CU-09` (*Coding assistant supervisionato*) e `CU-11` (*Chatbot/tutor didattico*): supporto socratico governato dal **livello didattico AUP** (`Livello 1`, `Livello 2`, `Livello 3`, AUP-IA §4.3) e dal **pacchetto attività** (`.maieutica.json`) predisposto dal docente.
   - `CU-12` (*Strumento compensativo o di accessibilità*): controlli universali di **scaffolding cognitivo** secondo i principi dell'*Universal Design for Learning* (`UDL`) per supportare anche studenti con PDP/PEI senza alcuna etichetta clinica o trattamento di dati sanitari ex art. 9 GDPR ([ADR-0002](./docs/adr/0002-udl-scaffolding-without-health-profiling.md)).
@@ -59,7 +63,7 @@ A differenza dei comuni assistenti di codifica o chatbot generalisti in cloud ch
                    ▼
 ┌────────────────────────────────────────────────────────────────────────────┐
 │             Motore di inferenza locale (LM Studio / OpenAI API)            │
-│  • Default: modalità Standalone Loopback (http://127.0.0.1:1234/v1)        │
+│  • Default: modalità Standalone Loopback ([http://127.0.0.1:1234/v1](http://127.0.0.1:1234/v1))        │
 │  • Opzione lab: modalità endpoint LAN (http://<IP-LAN-RFC1918>:1234/v1)    │
 │  • Rifiuto strutturale di qualsiasi IP/dominio pubblico su Internet        │
 └────────────────────────────────────────────────────────────────────────────┘
@@ -68,6 +72,7 @@ A differenza dei comuni assistenti di codifica o chatbot generalisti in cloud ch
 ### Struttura del repository
 
 - [`GLOSSARY.md`](./GLOSSARY.md): glossario canonico del linguaggio ubiquo di dominio (pedagogia, governance AUP-IA/PUIA e architettura).
+- [`LICENSE`](./LICENSE): licenza `Flowgica Sustainable Use License, Version 1.0`.
 - [`docs/adr/`](./docs/adr/): Architecture Decision Records (`0001`..`0004`).
 - [`docs/manuali/manuale-docente.md`](./docs/manuali/manuale-docente.md): **Manuale per il docente e l'assistente tecnico** (installazione di laboratorio loopback/LAN, provisioning air-gapped, configurazione didattica, gestione della lezione e verifica della **dichiarazione d'uso IA**).
 - [`docs/manuali/manuale-studente.md`](./docs/manuali/manuale-studente.md): **Manuale operativo per lo studente** (patto educativo AUP-IA, guida al **pre-impegno cognitivo**, uso dei due pannelli, **scaffolding cognitivo**, **modalità Rubber Duck**, consegna finale e appendice per l'uso domestico).
@@ -138,8 +143,8 @@ Per le istruzioni dettagliate di installazione nei laboratori scolastici, config
 
 ---
 
-## 6. Autore e licenza
+## 6. Autore, ecosistema e licenza
 
-- **Ideazione e sviluppo**: Luciano Vitale
-- **Contesto istituzionale**: I.I.S.S. "Marconi-Hack" - Bari
-- **Licenza**: open source con licenza **MIT License** — `Copyright (c) 2026 Luciano Vitale - I.I.S.S. "Marconi-Hack" - Bari`. Consultare il file [LICENSE](./LICENSE) per il testo integrale.
+Progettato e sviluppato in autonomia da **Luciano Vitale** nell'ambito dell'ecosistema `flowgica.it` · `flowgica.ai` (dove **StudIA** costituisce anche il modulo maieutico integrato nel profilo *education* di **Flowgica**).
+
+Copyright (c) 2026 Luciano Vitale. Questo progetto è distribuito in modalità *source-available* sotto licenza **Flowgica Sustainable Use License, Version 1.0** (uso gratuito consentito per scopi personali, didattici, scolastici e per operazioni aziendali interne; divieto di vendita, ridistribuzione commerciale, deploy a pagamento verso terzi o erogazione come servizio gestito, PaaS o SaaS senza specifico accordo scritto di licenza con l'autore). Per il testo integrale, consulta il file [LICENSE](./LICENSE).
