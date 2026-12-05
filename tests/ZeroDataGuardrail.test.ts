@@ -7,12 +7,12 @@ import {
 describe('ZeroDataGuardrail', () => {
   describe('ispezione dati personali (PII)', () => {
     test('rileva indirizzi email sia personali che istituzionali', () => {
-      const text = 'Puoi contattarmi a mario.rossi@marconihack.edu.it oppure su test.dev@gmail.com per il codice.';
+      const text = 'Puoi contattarmi a mario.rossi@scuola-esempio.edu.it oppure su test.dev@gmail.com per il codice.';
       const result = inspectZeroData(text);
 
       expect(result.allowed).toBe(false);
       expect(result.categories).toContain('pii');
-      expect(result.violations.some((v) => v.category === 'pii' && v.match.includes('mario.rossi@marconihack.edu.it'))).toBe(true);
+      expect(result.violations.some((v) => v.category === 'pii' && v.match.includes('mario.rossi@scuola-esempio.edu.it'))).toBe(true);
       expect(result.violations.some((v) => v.category === 'pii' && v.match.includes('test.dev@gmail.com'))).toBe(true);
     });
 
@@ -58,7 +58,7 @@ describe('ZeroDataGuardrail', () => {
 
     test('rileva e sanitizza presentazioni discorsive con nome, cognome e classe nel pre-impegno o nel dialogo', () => {
       const originalScenario =
-        'Sono Luciano Vitale della classe 3IC, la mia mail è luciano.vitale@marconihack.edu.it e non capisco come mai se inserisco 3 ottengo 333 invece che 9....';
+        'Sono Mario Rossi della classe 3A, la mia mail è mario.rossi@scuola-esempio.edu.it e non capisco come mai se inserisco 3 ottengo 333 invece che 9....';
       const result = inspectZeroData(originalScenario);
 
       expect(result.allowed).toBe(false);
@@ -149,7 +149,7 @@ describe('ZeroDataGuardrail', () => {
 
       const discursiveVariants = [
         'la password è Segreto123!',
-        'La password del wifi è marconi2026',
+        'La password del wifi è laboratorio2026',
         'la password di root è toor1234',
         "la password dell'account è qwerty99",
         'uso come password pippopluto',
