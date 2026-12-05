@@ -1,10 +1,11 @@
 {
   "name": "tutor-maieutico",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Tutor Maieutico Didattico (Zero-Data, 100% Offline Loopback & LAN Endpoint) per i laboratori dell'I.I.S.S. Marconi-Hack",
+  "description": "StudIA — Tutor maieutico didattico (zero-data, 100% offline su loopback e endpoint LAN) per i laboratori di informatica",
   "author": "Luciano Vitale",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
