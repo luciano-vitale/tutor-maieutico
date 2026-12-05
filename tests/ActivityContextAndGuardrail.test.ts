@@ -9,7 +9,7 @@ import {
 import { FakeEnvironmentPort, FakeInferencePort } from './fakes';
 
 describe('ActivityContext and AntiSolutionGuardrail in MaieuticSessionEngine (Seam 2)', () => {
-  test('supporta i 6 preset curricolari dell\'I.I.S.S. Marconi-Hack con metadati definiti', () => {
+  test('supporta i 6 preset curricolari con metadati definiti', () => {
     const expectedPresetIds = ['pseudocode', 'c_cpp', 'python', 'java', 'sql', 'web'];
     const actualIds = CURRICULAR_PRESETS.map((p) => p.id);
     expect(actualIds).toEqual(expectedPresetIds);
