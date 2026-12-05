@@ -219,7 +219,7 @@ describe('ZeroDataGuardrail', () => {
     test('sostituisce i match sensibili con [DATO RIMOSSO] preservando la struttura del codice', () => {
       const rawInput = [
         '// Autore: Mario Rossi',
-        '// Email: mario.rossi@marconihack.edu.it',
+        '// Email: mario.rossi@scuola-esempio.edu.it',
         'const apiKey = "sk-1234567890abcdef12345678";',
         'int somma(int a, int b) { return a + b; }',
       ].join('\n');
@@ -227,7 +227,7 @@ describe('ZeroDataGuardrail', () => {
       const sanitized = sanitizeZeroData(rawInput);
 
       expect(sanitized).not.toContain('Mario Rossi');
-      expect(sanitized).not.toContain('mario.rossi@marconihack.edu.it');
+      expect(sanitized).not.toContain('mario.rossi@scuola-esempio.edu.it');
       expect(sanitized).not.toContain('sk-1234567890abcdef12345678');
       expect(sanitized).toContain('[DATO RIMOSSO]');
       expect(sanitized).toContain('int somma(int a, int b) { return a + b; }');
