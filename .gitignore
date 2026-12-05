@@ -81,7 +81,7 @@ env/
 *.db
 
 # Materiali ausiliari e documentazione interna (non distribuiti pubblicamente)
-intestazione-marconi-hack.jpg
+intestazione-*.jpg
 screenshots/
 normativa/
 docs/prompt-log.md
